@@ -1,0 +1,50 @@
+name: solana_wallet
+description: A decentralized multi-currency wallet with Solana integration
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+
+  # Solana & Crypto
+  solana: ^0.31.2+1
+  bip39: ^1.0.6
+  ed25519_hd_key: ^2.2.0
+  hex: ^0.2.0
+  
+  # Secure Storage
+  flutter_secure_storage: ^9.0.0
+  
+  # UI Components
+  cupertino_icons: ^1.0.6
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^3.5.5
+  
+  # Utilities
+  intl: ^0.18.1
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#14F195"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
